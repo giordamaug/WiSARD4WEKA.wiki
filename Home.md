@@ -15,5 +15,5 @@ The WiSARD4WEKA package implements a multi-class classification method based on 
 For more information on the WiSARD classifier implemented in the WiSARD4WEKA package, see:
 
 > Massimo De Gregorio and Maurizio Giordano (2018).<br> 
-> An experimental evaluation of weightless neural networks for multi-class<br>
-> classification. Journal of Applied Soft Computing. Vol.72. pp. 338-354
+> ''An experimental evaluation of weightless neural networks for multi-class'' classification.<br>
+> <i>Journal of Applied Soft Computing</i>. Vol.72. pp. 338-354
